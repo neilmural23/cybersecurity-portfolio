@@ -4,19 +4,19 @@ Each project explains the objective, tools used, investigation process, supporti
 
 
 ## Labs and Projects
-### 01 - DNS Traffic Analysis
+### [01 - DNS Traffic Analysis](Lab-01-Wireshark-DNS/)
 **Tool:** Wireshark
 Investigated successful and failed DNS lookups, matched queries with responses and calculated response times
 
-### 02 - Phishing Email Analysis
+### [02 - Phishing Email Analysis](Lab-02-Phishing-Email-Analysis/)
 **Environment:** Simulated email scenario
 Examined social engineering indicators, assessed supporting evidence and documented recommended response actions
 
-### 03 - Malware Triage
+### [03 - Malware Triage](Lab-03-Malware-Triage/)
 **Environment:** Simulated event logs
 Reconstructed an event timeline, assessed suspected malware behaviour and recommended containment and evidence preservation steps
 
-### 04 - Hashing and File Integrity
+### [04 - Hashing and File Integrity](Lab-04-Hashing-File-Integrity/)
 **Tool:** Windows Powershell
 Compared SHA-256 hashes before and after file changes, verified repeatability and explained the limitations of hash comparison
 
