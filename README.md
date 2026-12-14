@@ -20,6 +20,10 @@ Reconstructed an event timeline, assessed suspected malware behaviour and recomm
 **Tool:** Windows Powershell
 Compared SHA-256 hashes before and after file changes, verified repeatability and explained the limitations of hash comparison
 
+### [05 - Windows Support and Troubleshooting](Lab-05-Windows-Support-Troubleshooting/)
+**Tools:** Windows Settings, NTFS permissions, Command Prompt and Windows print queue
+Created and verified a local standard account, configured and tested read-only folder access, verified Wi-Fi printing and documented a simulated support request.
+
 
 ## Approach
 - Distinguish observations from assumptions
