@@ -24,6 +24,10 @@ Compared SHA-256 hashes before and after file changes, verified repeatability an
 **Tools:** Windows Settings, NTFS permissions, Command Prompt and Windows print queue
 Created and verified a local standard account, configured and tested read-only folder access, verified Wi-Fi printing and documented a simulated support request.
 
+### [06 - AI-Assisted IT Service Desk & Workflow Tracker](Lab-06-AI-Assisted-IT-Workflow/)
+**Tools:** Excel, ChatGPT and Word
+Built a 20-ticket simulated workflow with triage criteria, AI-assisted recommendations, documented human review and an Excel dashboard. Used dropdowns, conditional formatting, formulas and charts to track results and assessment agreement.
+
 
 ## Approach
 - Distinguish observations from assumptions
