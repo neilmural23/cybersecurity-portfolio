@@ -33,6 +33,7 @@ Agreement measures consistency with simplified lab rules, not independently vali
 - [AI prompt](ai_prompt.txt)
 - [Original AI response](ai_triage_output.txt)
 - [Download review workbook](Alert-Review.xlsx)
+Results are written to triage_results.csv in the project folder. Running the script again overwrites that generated file.
 
 ## Run the Classifier
 Requires Python 3 and no additional packages.
