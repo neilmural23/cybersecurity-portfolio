@@ -28,6 +28,10 @@ Created and verified a local standard account, configured and tested read-only f
 **Tools:** Excel, ChatGPT and Word
 Built a 20-ticket simulated workflow with triage criteria, AI-assisted recommendations, documented human review and an Excel dashboard. Used dropdowns, conditional formatting, formulas and charts to track results and assessment agreement.
 
+### [07 - AI-Assisted Security Alert Triage](Lab-07-AI-Assisted-Security-Alert-Triage/)
+**Tools:** Python, Claude, Excel and MITRE ATT&CK
+Built a rule-based workflow for eight synthetic security alerts, reviewed AI-generated assessments, tested handling of an embedded prompt injection instruction and documented candidate ATT&CK mappings and incident response recommendations.
+
 
 ## Approach
 - Distinguish observations from assumptions
