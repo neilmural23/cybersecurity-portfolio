@@ -28,10 +28,10 @@ Agreement measures consistency with simplified lab rules, not independently vali
 ## Project Files
 - [Report and incident write-ups](Security-Alert-Triage-Report.pdf)
 - [Python classifier](triage.py)
-- [Synthetic alerts](data/alerts.csv)
-- [Python results](outputs/triage_results.csv)
+- [Synthetic alerts](alerts.csv)
+- [Python results](triage_results.csv)
 - [AI prompt](ai_prompt.txt)
-- [Original AI response](outputs/ai_triage_output.txt)
+- [Original AI response](ai_triage_output.txt)
 - [Download review workbook](Alert-Review.xlsx)
 
 ## Run the Classifier
