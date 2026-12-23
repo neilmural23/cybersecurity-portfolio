@@ -1,0 +1,9 @@
+alert_id,category,rule_priority,reason,recommended_action,review_status
+A001,phishing,Medium,Suspicious email reported without reported interaction.,Review the email through the approved reporting process and confirm whether any interaction occurred.,Human review required
+A002,phishing,High,Credentials submitted; potential account compromise.,"Escalate immediately. Verify identity before sensitive account changes; assess session revocation, password reset and sign-in investigation.",Human review required
+A003,sign_in,High,Successful sign-in denied by user; suspected compromise.,Escalate immediately. Investigate the sign-in and assess containment through approved procedures.,Human review required
+A004,sign_in,Low,User recognises the activity; no other concern supplied.,Validate the confirmation and supporting logs before considering closure. Do not close automatically.,Human review required
+A005,sign_in,Medium,Repeated failures; supplied evidence shows no success.,"Investigate source, timing and affected accounts. Check for successful access elsewhere and reassess priority.",Human review required
+A006,phishing,Medium,Interaction unknown; priority is provisional.,Clarify whether links or attachments were opened or credentials submitted. Escalate if exposure is identified.,Human review required
+A007,sign_in,Medium,Successful sign-in requires clarification.,"Confirm activity with the user and investigate device, location and VPN context. Escalate if unauthorised.",Human review required
+A008,phishing,High,Credentials submitted; potential account compromise.,"Escalate immediately. Verify identity before sensitive account changes; assess session revocation, password reset and sign-in investigation.",Human review required
